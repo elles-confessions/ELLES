@@ -1,19 +1,29 @@
-# ELLES: Confessions d'un borratxo 
+# Welcome to your Lovable project
 
-Paquet preparat per publicar amb GitHub Pages.
+This project was built with [Lovable](https://lovable.dev).
 
-## Publicació
-1. Descomprimeix aquest ZIP.
-2. Puja **el contingut** d'aquesta carpeta al directori arrel del repositori GitHub (no la carpeta contenidora).
-3. Comprova que `index.html` quedi directament a l'arrel.
-4. A GitHub, ves a **Settings → Pages**.
-5. A **Build and deployment**, selecciona **Deploy from a branch**, branca `main` i carpeta `/ (root)`, i desa.
+## Build with Lovable
 
-## Estructura
-- `index.html`: entrada principal del llibre.
-- `assets/`: imatges i altres recursos.
-- `assets/js/app.js`: fitxer JavaScript conservat al projecte.
-- `assets/css/styles.css`: full d'estils conservat al projecte.
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
 
-Nota: la versió actual d'`index.html` conté els seus estils i scripts incorporats directament; els fitxers `assets/js/app.js` i `assets/css/styles.css` es conserven a l'estructura del projecte, però no s'importen automàticament per aquesta pàgina.
-\n\n## Actualització 2026-11-06\n- Integrada l’animació GIF `animació/capitol-I-animacio.gif` al final del text del Capítol I, dins la caixa de lectura.\n- Mantinguts els capítols, estils i funcionalitats originals.\n
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
+
+## Built with
+
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS

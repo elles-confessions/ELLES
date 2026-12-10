@@ -1,0 +1,14 @@
+ELLES — Còpia del projecte actual per pujar manualment a GitHub
+
+1. Descomprimeix aquest ZIP.
+2. Obre el teu repositori a GitHub i tria Add file → Upload files.
+3. Puja els fitxers i les carpetes descomprimits, no només el ZIP.
+4. Desa els canvis amb Commit changes.
+
+La web d’ELLES és a public/elles/: index.html, app.js, style.css i assets/. El vídeo està inclòs i enllaçat localment.
+
+GitHub emmagatzema el projecte; això no publica automàticament la web. Per a GitHub Pages pots copiar el contingut de public/elles/ a l’arrel d’un repositori dedicat a la web estàtica i activar Pages.
+
+IMPORTANT: GitHub Pages només serveix la part estàtica. Els comptes, els saldos i els desbloquejos segurs necessiten l’aplicació connectada a Lovable Cloud; les rutes /auth i /wallet-bridge no funcionen només amb GitHub Pages.
+
+El ZIP inclou el codi i les migracions, però no dades de comptes ni saldos, claus privades, .env, dependències instal·lades ni historial Git.

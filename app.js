@@ -60,7 +60,7 @@ Vam fixar de nou una cita, aquest cop vaig pujar al.tren sense pensar-ho. Amb el
 const chapterJúliaText = "La primera cita va ser genial. Ella era guia turística, així que podíem parlar de història, criticar els guiris i quins llocs encara un barceloní podia demanar una cervesa sense desmaiar-se per el preu.\n\nEm va dur en un bar que no havia estat mai, em va impressionar. El bar ja s’estava hipsterintzant però els preus eren potables.\n\nElla era molt riallera, uns llavis fins i unes dents perfectes. Ulleres sexis i tot haver sortit de fer deu hores, estava engrescada amb la cita.\n\nVam anar a sopar a un vegà del carrer Ferran. Va resultar ser un restaurant pretensiós, amb poc talent i car. Però la conversa era tant dolça que era impossible amagar-se.\n\nQuan la xef em va preguntar què tal el sopar, vaig dissimular. Però si vaig fer un apunt. Havia vist un intent fallit d’imitació de la primera època de Ferran Adrià, la xef es va quedar bocabadada quan vaig mencionar-ho. Vam seguir parlant de cuina i elaboracions, la dona es feia creus que no fos cuiner professional.\n\nLa Júlia em mirava somrient, després em va tirar unes quantes floretes.\n\n-Historia de Barcelona, música, cultura popular i cuina… De què no saps tu?\n\nEn aquells moments encara no sabia si besar-la. La veia massa santa, massa bona noia per mi.\n\nVam fer una cervesa a les escales de la plaça del Rei on casualment vaig fer una de les millors fotografies de la meva vida. La lluna plena, l’arquitectura gòtica i les seves ombres.\n\nVam seguir parlant però no vaig tenir cap impuls, crec que se la veia cansada i em sabia greu allargar.\n\nVa donar la casualitat que tenia la moto aparcada quasi al costat de la meva bicicleta, així que vam anar a per elles. Tenia una moto gran com búfal, es va posar la jupa i llavors quan volia morrejar-la ja tenia el casc posat.\n\nAl dia següent la vaig escriure per agendar una altra cita.\n\nLa segona cita no recordo molt bé on va ser, però si que en algun moment ja estàvem un damunt de l’altre. Força embriagats.\n\nAixí van passar unes quantes cites. Ella plegava tardíssim, jo feia temps sopant la, després bevent una cervesa i per quan arribava ja em demanava el primer vodka.\n\nMai follàvem, falta de temps, ebris i cansats.\n\nEn pocs dies la vaig presentar a les amigues, ella va pillar un pet dels bons. Es va pujar damunt la taula del nostre bar i va començar a ballar. Quina cosa més sexy, no m'havia fixat que realment era un tros de dona.\n\nUn matí, sí, un matí, la Júlia tenia unes hores lliures. Era eloment de fotre un clau dels bons. Després de superar la meva ressaca, jugar un torneig de pàdel i fer onze quilòmetres amb bici per arribar al casa seva primer em diu de dinar. Ja m’anava bé per recuperar energia, tornar a fotre smashos i víbores per tot arreu.\n\nPer fi, vam pujar al seu pis. Va posar els Stones que en aquella època els odiava força i apart no sé quin disc dels norantes va posar que era horrible. Tot i així ja tenia mig rabo fora allà al sofà quan li vaig dir, potser que anem al llit, no?\n\nLlavors va dir que no podríem estar tranquils per el gat… Pensava que feia broma, era impossible follar en aquell sofà tant petit, amb la finestra oberta amb un sol infernal i el putu Jagget cantant gilipollades. Se'm va escapar el riure. Bé, vam intentar estar al seu dormitori i el putu gat cridava i rascava la porta com si l’estiguès perseguint Satanàs.\n\nApa, altre cop al mini sofà i la meva polla intentant aguantar el tipus. Però la pobre no podia més…\n\n-Espera que ja sé com solucionar-ho. -va dir la Júlia.\n\nJo el primer que vaig pensar va ser, es posarà llenceria però no em barrica gaire. Després vaig pensar, nata, strap-on o alguna cosa BDSM.\n\nVa aparèixer amb llenceria, cosa que mai m'ha excitat i va ser un fracàs total. Però us dic una cosa, des de aquell dia, tinc el record del cuerpazo increïble de la Júlia amb una exquisita llenceria que encara avui en dia me la posa dura. Ella va aconseguir que entregues aquell fetixe que té tanta gent.\n\nEl deu de desembre, va morir Roberto Iniesta. Em vaig assabentar a les set del matí. Vaig agafar la guitarra i em vaig passar el dia sencer al llit tocant totes les seves cançons, bevent i plorant. A la nit vam anar a un concert, el dia següent em va enviar un missatge: Massa alcohol, no m’interessa tenir una relació així.\n\nBé, raó en tenia però ella bé que bevia i força. Apart sempre quedàvem després de sopar, hores de dormir o de festa.";
 const chapterSevenText = ""; // Capítol VII creat, pendent d’incorporar-hi el text.
 const chapterTitles = {1:"Compartir és viure",2:"Sandra i Marc",3:"Laia la del poble",4:"Laia Punky",5:"El cul de la Gemma",6:"Míriam número 1",7:"Les bessones (Clickbait)",8:"Especial: Mariajo pegging",50:"Júlia"};
-const chapterTexts = {1:chapterOneText,2:chapterTwoText,3:chapterThreeText,4:chapterFourText,7:chapterSevenText,8:chapterMariajoText,50:chapterJúliaText};
+const chapterTexts = {1:chapterOneText,2:chapterTwoText,3:chapterThreeText,4:chapterFourText,7:chapterSevenText,8:chapterMariajoText};
 let currentChapter = 1;
 
 const story = document.getElementById("story");
@@ -148,7 +148,7 @@ let completionPending = false;
 let chapterOneCompleted = false;
 let readingStartedAt = null;
 let totalWordCount = text.trim().split(/\s+/).filter(Boolean).length;
-const chunkHistory = [0];
+const chunkHistory = [];
 
 const scenes = [
   `<svg viewBox="0 0 240 90"><circle class="line" cx="78" cy="34" r="19"/><path class="line" d="M78 53v27m-13-9h26"/><path class="line" d="M157 8h10v12l-2 5v5c8 5 11 12 11 22v17c0 4-3 7-7 7h-14c-4 0-7-3-7-7V52c0-10 3-17 11-22v-5l-2-5V8Z"/><path class="line" d="M157 8h10m-17 39h26"/><path class="soft" d="M149 47h27v22c0 4-3 7-7 7h-14c-4 0-7-3-7-7V47Z"/></svg>`,
@@ -225,6 +225,21 @@ function updateChapterRowState(number, button) {
     status.classList.add("chapter-arrow");
   }
 }
+function sortChapterMenu() {
+  const card = chapterIndex.querySelector(".index-card");
+  const anchor = card.querySelector(".anti-porn-row");
+  const suffixes = {1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",50:"fifty"};
+  const chapters = Object.entries(suffixes).map(([number, suffix]) => ({
+    number: Number(number), button: document.getElementById(`chapter-${suffix}`),
+    published: typeof chapterTexts[number] === "string" && chapterTexts[number].trim().length > 0
+  })).filter(chapter => chapter.button);
+  chapters.sort((a, b) => Number(b.published) - Number(a.published) || a.number - b.number);
+  for (const chapter of chapters) {
+    card.insertBefore(chapter.button, anchor);
+    const comments = document.getElementById(`chapter-comments-${chapter.number}`);
+    if (comments) card.insertBefore(comments, anchor);
+  }
+}
 function refreshChapterMenu() {
   for (let n=4;n<=6;n++) {
     const suffix=["","","","","four","five","six"][n];
@@ -290,6 +305,7 @@ function refreshChapterMenu() {
   }
   renderChapterListRatings();
   renderChapterCommentLinks();
+  sortChapterMenu();
 }
 
 // Cada capítol té el seu accés directe a la tertúlia i el seu recompte local.
@@ -326,7 +342,6 @@ try {
   if (typeof saved["7"] === "string" && saved["7"].trim() && !saved["8"]) { saved["8"]=saved["7"]; delete saved["7"]; localStorage.setItem("elles_admin_chapters",JSON.stringify(saved)); }
   for (const [key,value] of Object.entries(saved)) if (chapterTitles[key] && typeof value==="string" && value.trim()) chapterTexts[key]=value;
 } catch(e) {}
-refreshChapterMenu();
 // Assegura que el capítol IV (Laia Punky), que ja té text, quedi disponible.
 const laiaPunkyButton = document.getElementById("chapter-four");
 if (laiaPunkyButton && chapterTexts[4] && chapterTexts[4].trim()) {
@@ -340,7 +355,60 @@ if (laiaPunkyButton && chapterTexts[4] && chapterTexts[4].trim()) {
   }
 }
 
+// Pàgines intercalades amb imatges/animacions: {capítol: {índexParàgraf: [[fitxer, peu], ...]}}.
+const chapterMedia = {
+  50: {
+    2: [["julia-retrat.png", "Retrat de la Júlia amb ulleres vermelles"]],
+    10: [["julia-moto.png", "La Júlia al costat de la seva moto"]],
+    15: [["julia-ballant.gif", "La Júlia ballant damunt la taula del bar"]],
+    18: [["julia-gat.gif", "El gat de la Júlia davant la porta"]],
+    22: [["julia-llenceria.gif", "La Júlia amb llenceria"]],
+    23: [["roberto-guitarra.gif", "Un músic amb guitarra en record de Roberto Iniesta"], ["missatge-mobil.gif", "Un missatge al telèfon mòbil"]]
+  }
+};
+let mediaPages = []; // {offset, file, caption, shown}
+function buildMediaPages() {
+  mediaPages = [];
+  const media = chapterMedia[currentChapter];
+  if (!media) return;
+  const re = /\n\n/g; const ends = []; let m;
+  while ((m = re.exec(text)) !== null) ends.push(m.index + 2);
+  ends.push(text.length);
+  Object.keys(media).map(Number).sort((a,b)=>a-b).forEach(i => {
+    const offset = ends[Math.min(i, ends.length - 1)];
+    media[i].forEach(([file, caption]) => mediaPages.push({offset, file, caption, shown:false}));
+  });
+}
+function nextMediaLimit() {
+  const p = mediaPages.find(x => !x.shown && x.offset > position);
+  return p ? p.offset : text.length;
+}
+function showMediaPage(page) {
+  rememberPage(page);
+  page.shown = true;
+  removeMarker();
+  story.innerHTML = "";
+  const fig = document.createElement("figure"); fig.className = "media-page";
+  const img = document.createElement("img"); img.src = "./assets/" + page.file; img.alt = page.caption;
+  const cap = document.createElement("figcaption"); cap.textContent = page.caption;
+  fig.append(img); story.append(fig);
+  appendDots();
+  status.textContent = "IL·LUSTRACIÓ · SEGÜENT";
+  nextButton.disabled = false;
+  previousButton.disabled = chunkHistory.length < 2;
+}
+function rememberPage(media = null) {
+  const previous = chunkHistory[chunkHistory.length - 1];
+  if (previous && previous.position === position && previous.media === media) return;
+  chunkHistory.push({position, media, mediaShown: mediaPages.map(page => page.shown)});
+}
+function pendingMediaPage() {
+  return mediaPages.find(x => !x.shown && x.offset <= position);
+}
 function updateScene() {
+  if (scene) { scene.innerHTML = ""; scene.hidden = true; }
+  return;
+
   if (currentChapter === 2) {
     // Una il·lustració simbòlica per a cada fragment real del capítol II.
     // El recompte es basa en els salts de línia del text, no en índexs aproximats.
@@ -454,7 +522,7 @@ function fits(candidate) {
   return story.scrollHeight <= story.clientHeight + 1;
 }
 function findChunkEnd(preserveStory = false) {
-  const available = text.length - position;
+  const available = nextMediaLimit() - position;
   let low = 1, high = available, best = 0;
   while (low <= high) {
     const mid = Math.floor((low + high) / 2);
@@ -487,11 +555,12 @@ function findChunkEnd(preserveStory = false) {
 let chunkTextDone = false;
 let currentUtterance = null;
 function finishChunkDisplay() {
-  if (position < text.length) {
+  if (position < text.length || pendingMediaPage()) {
     appendDots();
     status.textContent = "PAUSA · SEGÜENT";
     nextButton.disabled = false;
   } else {
+    story.querySelector(".pause-dots")?.remove();
     // El text ha acabat, però esperem una acció explícita de l'usuari.
     if (!story.querySelector(".chapter-end-mark")) {
       const endMark = document.createElement("span");
@@ -538,7 +607,7 @@ function typeCharacter() {
 }
 function startChunk(preserveStory = false) {
   if (playing || position >= text.length) return;
-  if (chunkHistory[chunkHistory.length - 1] !== position) chunkHistory.push(position);
+  rememberPage();
   previousButton.disabled = chunkHistory.length < 2;
   if (!preserveStory) removeMarker();
   else story.querySelector(".pause-dots")?.remove();
@@ -547,7 +616,7 @@ function startChunk(preserveStory = false) {
   started = true;
   if (readingStartedAt === null) readingStartedAt = Date.now();
   startButton.disabled = true;
-  nextButton.disabled = true;
+  nextButton.disabled = false;
   status.textContent = "ESCRIVINT";
   appendCursor();
   chunkTextDone = false;
@@ -601,20 +670,37 @@ function showCompletionModal() {
   completeModal.hidden = false;
 }
 function nextChunk() {
-  if (!started || playing) return;
+  if (!started) return;
+  if (playing) {
+    stopTyping();
+    position = chunkEnd;
+    updateProgress();
+  }
+  stopReadAloud();
+  const media = pendingMediaPage();
+  if (media) { showMediaPage(media); return; }
   if (completionPending) {
     showCompletionModal();
     return;
   }
-  if (position >= text.length) return;
+  if (position >= text.length) {
+    removeMarker();
+    story.textContent = text.slice(chunkHistory[chunkHistory.length - 1].position);
+    finishChunkDisplay();
+    return;
+  }
   story.textContent = "";
   startChunk();
 }
 function previousChunk() {
-  if (playing || chunkHistory.length < 2) return;
+  if (chunkHistory.length < 2) return;
   stopTyping();
+  stopReadAloud();
   chunkHistory.pop();
-  position = chunkHistory[chunkHistory.length - 1];
+  const previous = chunkHistory[chunkHistory.length - 1];
+  position = previous.position;
+  completionPending = false;
+  mediaPages.forEach((page, index) => { page.shown = previous.mediaShown[index]; });
   chunkEnd = position;
   story.textContent = "";
   completeModal.hidden = true;
@@ -623,7 +709,8 @@ function previousChunk() {
   previousButton.disabled = chunkHistory.length < 2;
   updateProgress();
   updateScene();
-  startChunk();
+  if (previous.media) showMediaPage(previous.media);
+  else startChunk();
 }
 startButton.addEventListener("click", startChunk);
 nextButton.addEventListener("click", nextChunk);
@@ -675,12 +762,12 @@ if (indexBackButton) indexBackButton.addEventListener("click", () => {
 function renderJuliaChapter() {
   const imageAfter = {
     2: ["julia-retrat.png", "Retrat de la Júlia amb ulleres vermelles"],
-    9: ["julia-moto.png", "La Júlia al costat de la seva moto"],
-    14: ["julia-ballant.gif", "La Júlia ballant damunt la taula del bar"],
-    16: ["julia-gat.gif", "El gat de la Júlia davant la porta"],
-    20: ["julia-llenceria.gif", "La Júlia amb llenceria"],
-    22: ["roberto-guitarra.gif", "Un músic amb guitarra en record de Roberto Iniesta"],
-    22.5: ["missatge-mobil.gif", "Un missatge al telèfon mòbil"]
+    10: ["julia-moto.png", "La Júlia al costat de la seva moto"],
+    15: ["julia-ballant.gif", "La Júlia ballant damunt la taula del bar"],
+    18: ["julia-gat.gif", "El gat de la Júlia davant la porta"],
+    22: ["julia-llenceria.gif", "La Júlia amb llenceria"],
+    23: ["roberto-guitarra.gif", "Un músic amb guitarra en record de Roberto Iniesta"],
+    23.5: ["missatge-mobil.gif", "Un missatge al telèfon mòbil"]
   };
   const escapeHtml = value => value.replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
   let html = "";
@@ -688,8 +775,8 @@ function renderJuliaChapter() {
     html += `<p>${escapeHtml(paragraph).replace(/\\n/g, "<br>")}</p>`;
     const item = imageAfter[index];
     if (item) html += `<figure class="julia-chapter-image"><img src="./assets/${item[0]}" alt="${item[1]}" loading="lazy"><figcaption>${item[1]}</figcaption></figure>`;
-    if (index === 22) {
-      const phone = imageAfter[22.5];
+    if (index === 23) {
+      const phone = imageAfter[23.5];
       html += `<figure class="julia-chapter-image"><img src="./assets/${phone[0]}" alt="${phone[1]}" loading="lazy"><figcaption>${phone[1]}</figcaption></figure>`;
     }
   });
@@ -733,6 +820,8 @@ function renderJuliaChapter() {
 }
 const chapterJúliaParagraphs = ["La primera cita va ser genial. Ella era guia turística, així que podíem parlar de història, criticar els guiris i quins llocs encara un barceloní podia demanar una cervesa sense desmaiar-se per el preu.", "Em va dur en un bar que no havia estat mai, em va impressionar. El bar ja s’estava hipsterintzant però els preus eren potables.", "Ella era molt riallera, uns llavis fins i unes dents perfectes. Ulleres sexis i tot haver sortit de fer deu hores, estava engrescada amb la cita.", "Vam anar a sopar a un vegà del carrer Ferran. Va resultar ser un restaurant pretensiós, amb poc talent i car. Però la conversa era tant dolça que era impossible amagar-se.", "Quan la xef em va preguntar què tal el sopar, vaig dissimular. Però si vaig fer un apunt. Havia vist un intent fallit d’imitació de la primera època de Ferran Adrià, la xef es va quedar bocabadada quan vaig mencionar-ho. Vam seguir parlant de cuina i elaboracions, la dona es feia creus que no fos cuiner professional.", "La Júlia em mirava somrient, després em va tirar unes quantes floretes.", "-Historia de Barcelona, música, cultura popular i cuina… De què no saps tu?", "En aquells moments encara no sabia si besar-la. La veia massa santa, massa bona noia per mi.", "Vam fer una cervesa a les escales de la plaça del Rei on casualment vaig fer una de les millors fotografies de la meva vida. La lluna plena, l’arquitectura gòtica i les seves ombres.", "Vam seguir parlant però no vaig tenir cap impuls, crec que se la veia cansada i em sabia greu allargar.", "Va donar la casualitat que tenia la moto aparcada quasi al costat de la meva bicicleta, així que vam anar a per elles. Tenia una moto gran com búfal, es va posar la jupa i llavors quan volia morrejar-la ja tenia el casc posat.", "Al dia següent la vaig escriure per agendar una altra cita.", "La segona cita no recordo molt bé on va ser, però si que en algun moment ja estàvem un damunt de l’altre. Força embriagats.", "Així van passar unes quantes cites. Ella plegava tardíssim, jo feia temps sopant la, després bevent una cervesa i per quan arribava ja em demanava el primer vodka.", "Mai follàvem, falta de temps, ebris i cansats.", "En pocs dies la vaig presentar a les amigues, ella va pillar un pet dels bons. Es va pujar damunt la taula del nostre bar i va començar a ballar. Quina cosa més sexy, no m'havia fixat que realment era un tros de dona.", "Un matí, sí, un matí, la Júlia tenia unes hores lliures. Era eloment de fotre un clau dels bons. Després de superar la meva ressaca, jugar un torneig de pàdel i fer onze quilòmetres amb bici per arribar al casa seva primer em diu de dinar. Ja m’anava bé per recuperar energia, tornar a fotre smashos i víbores per tot arreu.", "Per fi, vam pujar al seu pis. Va posar els Stones que en aquella època els odiava força i apart no sé quin disc dels norantes va posar que era horrible. Tot i així ja tenia mig rabo fora allà al sofà quan li vaig dir, potser que anem al llit, no?", "Llavors va dir que no podríem estar tranquils per el gat… Pensava que feia broma, era impossible follar en aquell sofà tant petit, amb la finestra oberta amb un sol infernal i el putu Jagget cantant gilipollades. Se'm va escapar el riure. Bé, vam intentar estar al seu dormitori i el putu gat cridava i rascava la porta com si l’estiguès perseguint Satanàs.", "Apa, altre cop al mini sofà i la meva polla intentant aguantar el tipus. Però la pobre no podia més…", "-Espera que ja sé com solucionar-ho. -va dir la Júlia.", "Jo el primer que vaig pensar va ser, es posarà llenceria però no em barrica gaire. Després vaig pensar, nata, strap-on o alguna cosa BDSM.", "Va aparèixer amb llenceria, cosa que mai m'ha excitat i va ser un fracàs total. Però us dic una cosa, des de aquell dia, tinc el record del cuerpazo increïble de la Júlia amb una exquisita llenceria que encara avui en dia me la posa dura. Ella va aconseguir que entregues aquell fetixe que té tanta gent.", "El deu de desembre, va morir Roberto Iniesta. Em vaig assabentar a les set del matí. Vaig agafar la guitarra i em vaig passar el dia sencer al llit tocant totes les seves cançons, bevent i plorant. A la nit vam anar a un concert, el dia següent em va enviar un missatge: Massa alcohol, no m’interessa tenir una relació així.", "Bé, raó en tenia però ella bé que bevia i força. Apart sempre quedàvem després de sopar, hores de dormir o de festa."];
 
+chapterTexts[50] = chapterJúliaParagraphs.join("\n\n");
+refreshChapterMenu();
 function loadChapter(number) {
   // Els capítols especials resten bloquejats fins que hi hagi verificació real de membresia Patreon al servidor.
   if (number >= 8 && number !== 50) {
@@ -749,7 +838,7 @@ function loadChapter(number) {
   totalWordCount = text.trim().split(/\s+/).filter(Boolean).length;
   position = 0; chunkEnd = 0; started = false; playing = false;
   completionPending = false;
-  chunkHistory.length = 0; chunkHistory.push(0);
+  chunkHistory.length = 0;
   story.classList.remove("show-all-text");
   story.textContent = "";
   completeModal.hidden = true; chapterIndex.hidden = true;
@@ -759,10 +848,7 @@ function loadChapter(number) {
   document.getElementById("main-chapter-title").textContent = chapterTitles[number] || "";
   document.getElementById("main-chapter-subtitle").textContent = "";
   updateProgress(); updateScene(); updateReadingStats();
-  if (number === 50) {
-    renderJuliaChapter();
-    return;
-  }
+  buildMediaPages();
   startChunk();
 }
 for (const number of [1,2,3,4,5,6,7]) {
@@ -842,26 +928,75 @@ voiceButton.addEventListener("click", () => {
 const commentsModal = document.getElementById('comments-modal');
 const animationsButton = document.getElementById('animations-button');
 const animationsModal = document.getElementById('animations-modal');
-const chapterAnimationGif = document.getElementById('chapter-animation-gif');
-const chapterAnimationEmpty = document.getElementById('chapter-animation-empty');
-const chapterAnimations = {1:'assets/cinema/cap01.gif'};
+const cinemaVideo = document.getElementById('chapter-animation-video');
+const cinemaFeedback = document.getElementById('cinema-feedback');
+let resumeCinemaTyping = false;
 function openChapterCinema(){
-  const gifPath = chapterAnimations[currentChapter];
-  if (gifPath) {
-    chapterAnimationGif.src = gifPath;
-    chapterAnimationGif.alt = `Animació del capítol ${currentChapter}`;
-    chapterAnimationGif.hidden = false;
-    chapterAnimationEmpty.hidden = true;
-  } else {
-    chapterAnimationGif.removeAttribute('src');
-    chapterAnimationGif.hidden = true;
-    chapterAnimationEmpty.hidden = false;
-  }
+  resumeCinemaTyping = playing;
+  stopTyping();
+  stopReadAloud();
+  cinemaFeedback.hidden = true;
   animationsModal.hidden = false;
+  cinemaVideo.src = cinemaVideo.dataset.src;
+  cinemaVideo.currentTime = 0;
+  animationsModal.focus();
+  if (animationsModal.requestFullscreen) animationsModal.requestFullscreen().catch(() => {});
+  cinemaVideo.play().catch(() => {
+    if (!animationsModal.hidden) cinemaFeedback.hidden = false;
+  });
 }
-animationsButton.addEventListener('click', openChapterCinema);
-document.getElementById('close-animations').addEventListener('click',()=>{animationsModal.hidden=true;chapterAnimationGif.removeAttribute('src');});
-animationsModal.addEventListener('click',e=>{if(e.target===animationsModal){animationsModal.hidden=true;chapterAnimationGif.removeAttribute('src');}});
+function closeChapterCinema(){
+  if (animationsModal.hidden) return;
+  animationsModal.hidden = true;
+  cinemaVideo.pause();
+  cinemaVideo.removeAttribute('src');
+  cinemaVideo.load();
+  if (document.fullscreenElement === animationsModal) document.exitFullscreen().catch(() => {});
+  if (resumeCinemaTyping && started && position < chunkEnd) {
+    playing = true;
+    appendCursor();
+    timer = setInterval(typeCharacter, 25);
+  }
+  resumeCinemaTyping = false;
+  animationsButton.focus();
+}
+const CINEMA_UNLOCK_COST = 5;
+function gemBalance(){ return Number(localStorage.getItem('elles_gems') || 0) || 0; }
+function isSubscriber(){ return localStorage.getItem('elles_subscriber') === '1'; }
+function cinemaUnlocked(){ return localStorage.getItem('elles_cinema_unlocked') === '1'; }
+function needsCinemaPayment(){ return !isSubscriber() && !cinemaUnlocked(); }
+function unlockCinemaWithGems(){
+  const balance = gemBalance();
+  if (balance < CINEMA_UNLOCK_COST) return false;
+  localStorage.setItem('elles_gems', String(balance - CINEMA_UNLOCK_COST));
+  localStorage.setItem('elles_cinema_unlocked', '1');
+  return true;
+}
+const unlockModal = document.getElementById('unlock-modal');
+function requestChapterCinema(){
+  if (!needsCinemaPayment()) return openChapterCinema();
+  document.getElementById('gem-balance').textContent = gemBalance();
+  document.getElementById('unlock-feedback').hidden = true;
+  unlockModal.hidden = false;
+}
+document.getElementById('unlock-cancel').addEventListener('click', () => { unlockModal.hidden = true; });
+unlockModal.addEventListener('click', event => { if (event.target === unlockModal) unlockModal.hidden = true; });
+document.getElementById('unlock-confirm').addEventListener('click', () => {
+  if (!unlockCinemaWithGems()) { document.getElementById('unlock-feedback').hidden = false; return; }
+  unlockModal.hidden = true;
+  openChapterCinema();
+});
+animationsButton.addEventListener('click', requestChapterCinema);
+animationsModal.addEventListener('click', closeChapterCinema);
+animationsModal.addEventListener('keydown', event => {
+  if (event.key === 'Escape' || event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    closeChapterCinema();
+  }
+});
+document.addEventListener('fullscreenchange', () => {
+  if (!document.fullscreenElement && !animationsModal.hidden) closeChapterCinema();
+});
 const commentsButton = document.getElementById('comments-button');
 const commentsList = document.getElementById('comments-list');
 const commentsForm = document.getElementById('comment-form');
